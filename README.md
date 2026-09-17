@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Large Static Name Header (No Animation, High Clarity) -->
-<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=56&pause=1000&color=2D3748&center=true&vCenter=true&width=1000&height=90&lines=Aiman+Sarwar&repeat=false" alt="Aiman Bibi" />
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=56&pause=1000&color=2D3748&center=true&vCenter=true&width=1000&height=90&lines=Aiman+Bibi&repeat=false" alt="Aiman Bibi" />
 
 <!-- Bold Black Title & Subtitle Transition -->
 <a href="https://github.com/codewithaimii">
