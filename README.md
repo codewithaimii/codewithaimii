@@ -20,6 +20,8 @@
 </p>
  
 <img src="https://komarev.com/ghpvc/?username=codewithaimii&label=PROFILE%20VIEWS&color=111111&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/badge/LAHORE-PAKISTAN-111111?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-2ea44f?style=flat-square" alt="Open to work" />
  
 ---
  
@@ -30,7 +32,18 @@
 - 💼 **Full-Stack Web Developer** specializing in React, MERN, MEAN, and custom WordPress development.
 - 📈 **Digital Marketing & Technical SEO Specialist** focused on driving organic growth, CRO, and performance optimization.
 - 🚀 **Currently working on:** Scalable web applications and data-driven marketing solutions.
+- 🌱 **Currently learning:** Next.js & TypeScript
 - 🤝 **Open to:** Freelance projects, full-stack development roles, and growth strategy collaborations.
+- ⚡ **Fun fact:** I don't just build websites, I make sure Google can find them.
+ 
+---
+ 
+## 💡 What I Offer
+ 
+- 💻 **Web App Development** · Full-stack MERN / MEAN apps with REST APIs, authentication and responsive UI
+- 🧱 **WordPress Solutions** · Custom themes, plugin customization and fast business websites
+- 🔍 **Technical SEO** · Site audits, Core Web Vitals, schema, indexing and on-page optimization
+- 📊 **Growth & Analytics** · Google Analytics & Search Console setup, CRO and data-driven content strategy
  
 ---
  
@@ -81,6 +94,11 @@ A responsive portfolio showcasing full-stack projects, certifications, and techn
  
 <a href="https://github.com/codewithaimii/Personal-portfolio-website"><img src="https://img.shields.io/badge/View%20Repository-111111?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
  
+<div align="center">
+<br/>
+<a href="https://github.com/codewithaimii?tab=repositories"><img src="https://img.shields.io/badge/SEE%20ALL%20PROJECTS-007ACC?style=for-the-badge&logo=github&logoColor=white" alt="See all projects" /></a>
+</div>
+ 
 ---
  
 ## 🔥 GitHub Streak
@@ -104,7 +122,7 @@ A responsive portfolio showcasing full-stack projects, certifications, and techn
  
 <div align="center">
  
-*Always open to learning, collaborating, and building scalable web applications with high-impact digital strategies.*
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=16&pause=1500&color=2D3748&center=true&vCenter=true&width=750&lines=Always+open+to+learning+and+collaborating.;Building+scalable+web+apps+with+high-impact+digital+strategies.;Thanks+for+visiting!" alt="Footer" />
  
 </div>
  
