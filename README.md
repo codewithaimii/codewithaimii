@@ -1,7 +1,12 @@
 <div align="center">
  
-<!-- Large Static Name Header (No Animation, High Clarity) -->
-<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=56&pause=1000&color=2D3748&center=true&vCenter=true&width=1000&height=90&lines=Aiman+Bibi&repeat=false" alt="Aiman Bibi" />
+<!-- Greeting -->
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=007ACC&center=true&vCenter=true&width=1000&height=40&lines=Hi+there+%F0%9F%91%8B+I'm&repeat=false" alt="Hi there, I'm" />
+ 
+<!-- Large Name Header -->
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=900&size=90&duration=2500&pause=100000&color=111111&center=true&vCenter=true&width=1000&height=130&lines=Aiman+Bibi&repeat=false" alt="Aiman Bibi" />
+ 
+<img src="https://img.shields.io/badge/-%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94-007ACC?style=flat-square" height="4" width="160" alt="" />
  
 <!-- Bold Black Title & Subtitle Transition -->
 <a href="https://github.com/codewithaimii">
@@ -19,8 +24,6 @@
   </a>
 </p>
  
-<img src="https://komarev.com/ghpvc/?username=codewithaimii&label=PROFILE%20VIEWS&color=111111&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/badge/LAHORE-PAKISTAN-111111?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
 <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-2ea44f?style=flat-square" alt="Open to work" />
  
 ---
