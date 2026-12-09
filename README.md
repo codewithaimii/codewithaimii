@@ -44,10 +44,32 @@
  
 ## 💡 What I Offer
  
-- 💻 **Web App Development** · Full-stack MERN / MEAN apps with REST APIs, authentication and responsive UI
-- 🧱 **WordPress Solutions** · Custom themes, plugin customization and fast business websites
-- 🔍 **Technical SEO** · Site audits, Core Web Vitals, schema, indexing and on-page optimization
-- 📊 **Growth & Analytics** · Google Analytics & Search Console setup, CRO and data-driven content strategy
+<table align="center">
+<tr>
+<td align="center" width="50%">
+<img src="https://img.icons8.com/fluency/96/source-code.png" width="64" alt="Web development" /><br/>
+<b>Web App Development</b><br/>
+<sub>Full-stack MERN / MEAN apps with REST APIs, authentication and responsive UI</sub>
+</td>
+<td align="center" width="50%">
+<img src="https://img.icons8.com/color/96/wordpress.png" width="64" alt="WordPress" /><br/>
+<b>WordPress Solutions</b><br/>
+<sub>Custom themes, plugin customization and fast business websites</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://img.icons8.com/fluency/96/search.png" width="64" alt="Technical SEO" /><br/>
+<b>Technical SEO</b><br/>
+<sub>Site audits, Core Web Vitals, schema, indexing and on-page optimization</sub>
+</td>
+<td align="center" width="50%">
+<img src="https://img.icons8.com/fluency/96/combo-chart.png" width="64" alt="Growth and analytics" /><br/>
+<b>Growth & Analytics</b><br/>
+<sub>Google Analytics & Search Console setup, CRO and data-driven content strategy</sub>
+</td>
+</tr>
+</table>
  
 ---
  
