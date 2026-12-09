@@ -43,26 +43,33 @@
 ---
  
 ## 💡 What I Offer
-
-<div align="center">
-
-<i>From pixel-perfect code to page-one rankings — everything your product needs to grow.</i>
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Web_App_Development-MERN_%C2%B7_MEAN_%C2%B7_REST_APIs-007ACC?style=for-the-badge&logo=react&logoColor=white&labelColor=111111" height="34" alt="Web App Development" /><br/>
-<sub>Full-stack apps with secure APIs, authentication and fully responsive UI</sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/WordPress_Solutions-Themes_%C2%B7_Plugins_%C2%B7_Speed-21759B?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=111111" height="34" alt="WordPress Solutions" /><br/>
-<sub>Custom themes, plugin customization and lightning-fast business websites</sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/Technical_SEO-Audits_%C2%B7_Core_Web_Vitals_%C2%B7_Schema-0F9D58?style=for-the-badge&logo=googlesearchconsole&logoColor=white&labelColor=111111" height="34" alt="Technical SEO" /><br/>
-<sub>Site audits, indexing fixes and on-page optimization that get you found</sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/Growth_%26_Analytics-GA4_%C2%B7_Search_Console_%C2%B7_CRO-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white&labelColor=111111" height="34" alt="Growth & Analytics" /><br/>
-<sub>Tracking setup, conversion-rate optimization and data-driven content strategy</sub>
-<br/><br/>
-
-</div>
+ 
+<table align="center">
+<tr>
+<td align="center" width="50%">
+<img src="https://img.icons8.com/fluency/96/source-code.png" width="64" alt="Web development" /><br/>
+<b>Web App Development</b><br/>
+<sub>Full-stack MERN / MEAN apps with REST APIs, authentication and responsive UI</sub>
+</td>
+<td align="center" width="50%">
+<img src="https://img.icons8.com/color/96/wordpress.png" width="64" alt="WordPress" /><br/>
+<b>WordPress Solutions</b><br/>
+<sub>Custom themes, plugin customization and fast business websites</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://img.icons8.com/fluency/96/search.png" width="64" alt="Technical SEO" /><br/>
+<b>Technical SEO</b><br/>
+<sub>Site audits, Core Web Vitals, schema, indexing and on-page optimization</sub>
+</td>
+<td align="center" width="50%">
+<img src="https://img.icons8.com/fluency/96/combo-chart.png" width="64" alt="Growth and analytics" /><br/>
+<b>Growth & Analytics</b><br/>
+<sub>Google Analytics & Search Console setup, CRO and data-driven content strategy</sub>
+</td>
+</tr>
+</table>
  
 ---
  
