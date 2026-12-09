@@ -4,9 +4,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=007ACC&center=true&vCenter=true&width=1000&height=40&lines=Hi+there+%F0%9F%91%8B+I'm&repeat=false" alt="Hi there, I'm" />
  
 <!-- Large Name Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=900&size=90&duration=2500&pause=100000&color=111111&center=true&vCenter=true&width=1000&height=130&lines=Aiman+Bibi&repeat=false" alt="Aiman Bibi" />
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=900&size=68&duration=2500&pause=100000&color=111111&center=true&vCenter=true&width=1000&height=100&lines=Aiman+Bibi&repeat=false" alt="Aiman Bibi" />
  
-<img src="https://img.shields.io/badge/-%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E2%80%94-007ACC?style=flat-square" height="4" width="160" alt="" />
+<!-- Animated rainbow divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="60%" alt="divider" />
  
 <!-- Bold Black Title & Subtitle Transition -->
 <a href="https://github.com/codewithaimii">
